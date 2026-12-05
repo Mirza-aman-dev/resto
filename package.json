@@ -1,0 +1,13 @@
+{
+  "name": "resto-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Resto — Full Stack Restaurant Management System (Electron Admin + Mobile Client + Supabase)",
+  "scripts": {
+    "dev:client": "npm --prefix client run dev",
+    "dev:admin": "npm --prefix admin run dev",
+    "build:client": "npm --prefix client run build",
+    "build:admin": "npm --prefix admin run build",
+    "build": "npm run build:client && npm run build:admin"
+  }
+}
